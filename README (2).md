@@ -1,11 +1,11 @@
 # The Chelsea Chronicles — Christmas Special 2026
 
-A fan-made, magical-school-inspired Christmas gift website for Chelsea. Sprint 1 is designed to be a complete, presentable release before any game development begins.
+A magical-school-inspired Christmas gift website for Chelsea. Sprint 1 is designed to be a complete, presentable release before any game development begins.
 
 ## What's included
 
 - A responsive, animated Christmas landing page with an original CSS castle illustration.
-- An openable acceptance-letter experience with the requested line: **“You're a wizard, Chelsea.”**
+- An openable acceptance-letter experience with the line: **“You're a wizard, Chelsea.”**
 - A sequence of **19 balloons**, with one balloon visible at a time. Each click advances to the next balloon; the 19th completes the experience.
 - Four house cards and their heads of house.
 - Twenty original short holiday greetings attributed to familiar story characters. These are fan-made messages, not quotations from the books or films.
